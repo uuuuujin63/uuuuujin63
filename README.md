@@ -5,18 +5,13 @@
 <a href="https://github.com/uuuuujin63" target="_blank">
 <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
 </a>
-<a href="https://jainn.tistory.com/" target="_blank">
-<img src=https://img.shields.io/badge/blog-bloglovin%20.svg?style=for-the-badge&logo=Bloglovin&logoColor=white&color=000000 alt=tistory style="margin-bottom: 5px;"/>
-</a>
-  
+
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=yjkim0122)](https://solved.ac/yjkim0122/)
 
 ### Hello, I'm Yujin Kim!
 
 Good day!
-
-I am studying coding from South Korea.
 
 If you want to contact me, please leave me a message!
  
@@ -28,7 +23,6 @@ If you want to contact me, please leave me a message!
 ### ✨ Summary
 
 - 🔭 I’m studied Computer Engineering. 
-- 📝 I regularly solve problems on [my blog](https://jainn.tistory.com).  
 - 🌱 I was educated at the SSAFY
 - 💬 I'm working as a developer at Samsung Electronics
 
